@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jewelvah</title>
+
+    <!-- links -->
+    <link rel="icon" type="image/png" href="./assets/images/logo.png">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+  <a class="logo">
+    <img src="./assets/images/logo.png" alt="">
+  </a>
+
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#home" onclick="closeMenu()">Home</a></li>
+    <li><a href="#collections" onclick="closeMenu()">Collections</a></li>
+    <li><a href="#about" onclick="closeMenu()">About</a></li>
+    <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
+  </ul>
+
+  <div class="cart-icon" onclick="toggleCart()">
+    🛒
+    <span class="cart-count">0</span>
+  </div>
+
+  <!-- Hamburger (you can move left or right with CSS) -->
+  <div class="menu-toggle" onclick="toggleMenu()">
+    ☰
+  </div>
+</nav>
+
+
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Exquisite Jewelvah</h1>
+            <p>Discover timeless elegance with our exclusive jewelry collection</p>
+            <a href="#collections" class="cta-button">Explore Collection</a>
+        </div>
+    </section>
+
+    <!-- Collections Section -->
+    <section id="collections">
+        <h2>Our Collections</h2>
+        <div class="product-grid" id="productGrid">
+            <div class="product-card" onclick="addToCart('Diamond Elegance Ring', 1299)">
+                <div class="product-image placeholder">
+                    <img src="./assets/images/jewelvah1.jpg" alt="Diamond Elegance Ring">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Diamond Elegance Ring</h3>
+                    <p class="product-price">$1,299</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" onclick="addToCart('Golden Rose Necklace', 899)">
+                <div class="product-image placeholder">
+                    <img src="./assets/images/jewelveh2.jpg" alt="Golden Rose Necklace">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Golden Rose Necklace</h3>
+                    <p class="product-price">$899</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" onclick="addToCart('Sapphire Eternity Band', 1599)">
+                <div class="product-image placeholder">
+                    <img src="./assets/images/jewelveh3.jpg" alt="Sapphire Eternity Band">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Sapphire Eternity Band</h3>
+                    <p class="product-price">$1,599</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" onclick="addToCart('Pearl Drop Earrings', 399)">
+                <div class="product-image placeholder">
+                    <img src="./assets/images/jewelveh4.jpg" alt="Pearl Drop Earrings">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Pearl Drop Earrings</h3>
+                    <p class="product-price">$399</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" onclick="addToCart('Vintage Charm Bracelet', 699)">
+                <div class="product-image placeholder">
+                    <img src="./assets/images/jewelveh5.jpg" alt="Vintage Charm Bracelet">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Vintage Charm Bracelet</h3>
+                    <p class="product-price">$699</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" onclick="addToCart('Emerald Statement Ring', 1899)">
+                <div class="product-image placeholder">
+                    <img src="./assets/images/jewelveh6.jpg" alt="Emerald Statement Ring">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Emerald Statement Ring</h3>
+                    <p class="product-price">$1,899</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" onclick="addToCart('Emerald Statement Ring', 1899)">
+                <div class="product-image placeholder">
+                    <img src="./assets/images/jewelveh7.jpg" alt="Emerald Statement Ring">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Emerald Statement Ring</h3>
+                    <p class="product-price">$1,899</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" onclick="addToCart('Emerald Statement Ring', 1899)">
+                <div class="product-image placeholder">
+                    <img src="./assets/images/jewelveh8.jpg" alt="Emerald Statement Ring">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Emerald Statement Ring</h3>
+                    <p class="product-price">$1,899</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" onclick="addToCart('Emerald Statement Ring', 1899)">
+                <div class="product-image placeholder">
+                    <img src="./assets/images/jewelveh9.jpg" alt="Emerald Statement Ring">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Emerald Statement Ring</h3>
+                    <p class="product-price">$1,899</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" onclick="addToCart('Emerald Statement Ring', 1899)">
+                <div class="product-image placeholder">
+                    <img src="./assets/images/jewelveh10.jpg" alt="Emerald Statement Ring">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Emerald Statement Ring</h3>
+                    <p class="product-price">$1,899</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" onclick="addToCart('Emerald Statement Ring', 1899)">
+                <div class="product-image placeholder">
+                    <img src="./assets/images/jewelveh11.jpg" alt="Emerald Statement Ring">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Emerald Statement Ring</h3>
+                    <p class="product-price">$1,899</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" onclick="addToCart('Emerald Statement Ring', 1899)">
+                <div class="product-image placeholder">
+                    <img src="./assets/images/jewelveh12.jpg" alt="Emerald Statement Ring">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Emerald Statement Ring</h3>
+                    <p class="product-price">$1,899</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" onclick="addToCart('Emerald Statement Ring', 1899)">
+                <div class="product-image placeholder">
+                    <img src="./assets/images/jewelveh13.jpg" alt="Emerald Statement Ring">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Emerald Statement Ring</h3>
+                    <p class="product-price">$1,899</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" onclick="addToCart('Emerald Statement Ring', 1899)">
+                <div class="product-image placeholder">
+                    <img src="./assets/images/jewelveh14.jpg" alt="Emerald Statement Ring">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Emerald Statement Ring</h3>
+                    <p class="product-price">$1,899</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" onclick="addToCart('Emerald Statement Ring', 1899)">
+                <div class="product-image placeholder">
+                    <img src="./assets/images/jewelveh15.jpg" alt="Emerald Statement Ring">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Emerald Statement Ring</h3>
+                    <p class="product-price">$1,899</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" onclick="addToCart('Emerald Statement Ring', 1899)">
+                <div class="product-image placeholder">
+                    <img src="./assets/images/jewelveh16.jpg" alt="Emerald Statement Ring">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Emerald Statement Ring</h3>
+                    <p class="product-price">$1,899</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- <div class="product-card" onclick="addToCart('Emerald Statement Ring', 1899)">
+                <div class="product-image placeholder">
+               <img src="./assets/images/jewelveh17.jpg" alt="Emerald Statement Ring">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Emerald Statement Ring</h3>
+                    <p class="product-price">$1,899</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div> -->
+        </div>
+
+        <div class="pagination" id="pagination"></div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-content">
+            <h2>About Luxe Jewels</h2>
+            <p>For over three decades, Jewelvah has been redefining elegance with jewelry that celebrates life’s most
+                meaningful moments. Blending traditional artistry with contemporary design, our collections embody
+                sophistication that transcends time.</p>
+            <p>Each piece in our collection is meticulously crafted using only the finest materials - from conflict-free
+                diamonds to ethically sourced precious metals. We believe that true luxury lies not just in beauty, but
+                in the values behind every creation.</p>
+            <p>Whether you're celebrating an engagement, anniversary, or simply treating yourself to something special,
+                our collection offers timeless pieces that will be cherished for generations to come.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2>Contact Us</h2>
+        <div class="contact-container">
+            <!-- Left Side (Image) -->
+            <div class="contact-image">
+                <iframe width="356" height="634" src="https://www.youtube.com/embed/M9x2qArH1cM"
+                    title="DM for orders💌 #shorts #shortsfeed" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+
+
+            <!-- Right Side (Form) -->
+            <div class="contact-form-wrapper">
+                <form class="contact-form" onsubmit="submitForm(event)">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your full name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone</label>
+                        <input type="tel" id="phone" name="phone" placeholder="Your phone number">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="How can we help you?"
+                            required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-copyright">
+                © <span id="year"></span> Jewelvah. All rights reserved.
+            </div>
+            <div class="footer-social">
+                <span>Follow Us</span>
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/jewelvah?igsh=dmF1ZXZrb205eG14" class="social-icon"><i
+                            class="fa-brands fa-instagram" style="color: #fa7e1e;"></i></a>
+                    <a href="https://youtube.com/@anjanaaapramod?si=Bd2KExMyWadCC0Ab" class="social-icon"><i
+                            class="fa-brands fa-youtube" style="color: #FF0000;"></i></a>
+                    <a href="https://wa.me/+918848184825" class="social-icon"><i class="fa-brands fa-whatsapp"
+                            style="color: #25D366;"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-content">
+            <button class="close-cart" onclick="toggleCart()">✕</button>
+            <h2>Shopping Cart</h2>
+            <div id="cartItems"></div>
+            <div class="cart-total" id="cartTotal">Total: $0</div>
+            <button class="submit-btn" onclick="checkout()">Checkout</button>
+        </div>
+    </div>
+
+</body>
+
+</html>
